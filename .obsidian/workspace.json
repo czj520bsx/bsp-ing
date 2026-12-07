@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a5da96cd5d7ab946",
+        "id": "ea7c0e5992aaaef2",
         "type": "tabs",
         "children": [
           {
-            "id": "688f3a0b6fb3c830",
+            "id": "83711731c282f99e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "简历与面试.md",
+                "file": "国网多芯系统SMIOS（RK3562J）/调试日志/OOPS和PANIC排查.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "简历与面试"
+              "title": "OOPS和PANIC排查"
             }
           }
         ]
@@ -42,7 +42,7 @@
               "state": {
                 "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": true,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -185,15 +185,16 @@
       "bases:新建数据库": false
     }
   },
-  "active": "688f3a0b6fb3c830",
+  "active": "83711731c282f99e",
   "lastOpenFiles": [
+    "国网多芯系统SMIOS（RK3562J）/调试日志/外挂移植和oops.md",
     "国网多芯系统SMIOS（RK3562J）/杂项测试.md",
     "国网多芯系统SMIOS（RK3562J）/移植多媒体总览.md",
-    "简历与面试.md",
-    "cangjia-698-报文分类摘录.md",
     "698报文.md",
+    "cangjia-698-报文分类摘录.md",
     "功控逻辑-时间与越限倒计时.md",
     "Pasted image 20261021140422.png",
+    "简历与面试.md",
     "科旭",
     "国网多芯系统SMIOS（RK3562J）/Linux框架/drm框架移植.md",
     "file:E:/笔记/cangjia-698-报文分类摘录.md",
