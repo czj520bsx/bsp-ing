@@ -1,8 +1,10 @@
 # 摄像头框架通关指南（V4L2/MC 通用核心 + Rockchip 三层源码）
 
+> 相关：[[cam框架移植]] · [[移植多媒体总览]] · [[drm框架详解]] · [[ALSA框架详解]] · [[OOPS和PANIC排查]] · [[SMIOS-RK3562J]]
+
 > 目标：先建立 **Linux V4L2 + Media Controller + videobuf2** 通用模型，再对照本仓库 **Rockchip OOT 移植源码** 吃透 probe → 建链 → 出图 + 3A。  
 > 代码根（副本）：`kx/移植/cam/`；板级 DT：`kx/移植/rockchip/`、`kx/smios-sdk-v2.0/dts/`。  
-> 移植踩坑见 [`cam框架移植.md`](./cam框架移植.md)；上板短手册见 [`cam/README.md`](./cam/README.md)。
+> 移植踩坑见 [[cam框架移植]]；上板短手册见 `kx/移植/cam/README.md`。
 
 ---
 
@@ -349,7 +351,7 @@ dmesg 有 keep IQ…、skip BAY3D…、Waiting for 3A…
 | 第二次 REQBUFS 失败 | ③ 是否真 CMA、`-b 2` |
 | 第二次 Oops / dma_fd | ③ STREAMOFF 与 3A、keep IQ |
 
-更细案例：[`OOT-KO-OOPS-CASES.md`](./OOT-KO-OOPS-CASES.md) 15–20。
+更细案例：[[OOPS和PANIC排查|OOT-KO-OOPS-CASES]] 15–20。
 
 ---
 
@@ -357,9 +359,9 @@ dmesg 有 keep IQ…、skip BAY3D…、Waiting for 3A…
 
 | 项 | 路径 |
 |----|------|
-| 框架移植（故事+步骤） | `kx/移植/cam框架移植.md` |
-| 本文件 | `kx/移植/cam框架详解.md` |
+| 框架移植（故事+步骤） | [[cam框架移植]] |
+| 本文件 | [[cam框架详解]] |
 | 上板短手册 | `kx/移植/cam/README.md` |
 | 上板包 | `kx/移植/cam/cam-kos-198/` |
 | ISP 副本 | `kx/移植/cam/video_rkisp/` |
-| 从零总览 | `kx/移植/OOT-PORTING-GUIDE.md` |
+| 从零总览 | [[移植多媒体总览]] |

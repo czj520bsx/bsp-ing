@@ -1,3 +1,7 @@
+> 相关：[[启动链]] · [[kernel]] · [[uboot]] · [[README]]
+
+# rootfs
+
 注：本篇笔记只是在BusyBox + Buildroot基础上进行讲解
 ## BusyBox，Buildroot和rootfs的关系
 Buildroot 造出 rootfs；BusyBox 住在 rootfs 里，负责开机后当 pid 1。

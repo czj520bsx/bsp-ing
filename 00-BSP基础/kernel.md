@@ -1,4 +1,7 @@
-## 启动流程
+# kernel 启动流程
+
+> 相关：[[启动链]] · [[uboot]] · [[rootfs]] · [[README]]
+
 ### 启动概况
 汇编建环境 → start_kernel → rest_init 拆线程 → <mark style="background: #BBFABBA6;">initcall 探驱动</mark> → mount root → exec init。
 

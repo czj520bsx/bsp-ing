@@ -1,5 +1,7 @@
 # DRM 框架通关指南（通用核心 + Rockchip 三层源码）
 
+> 相关：[[drm框架移植]] · [[移植多媒体总览]] · [[ALSA框架详解]] · [[cam框架详解]] · [[OOPS和PANIC排查]] · [[SMIOS-RK3562J]]
+
 > 目标：先建立 **Linux DRM/KMS 通用模型**，再对照本仓库 **Rockchip OOT 移植源码** 吃透三层挂载与出图。  
 > 代码根：`kernel-5.10/drivers/gpu/drm/`，板级 DT：`kx/rockchip/`。
 
