@@ -17,6 +17,10 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
+<<<<<<< HEAD
   "scale": 0.7132754626224417,
+=======
+  "scale": 0.9999999999999992,
+>>>>>>> 628c4ca1e6609fabb1021467ee8798a27e29b2b0
   "close": true
 }
