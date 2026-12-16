@@ -1,8 +1,10 @@
 # SMIOS 多核板 ALSA/RK809 外挂移植记录
 
+> 相关：[[ALSA框架详解]] · [[移植多媒体总览]] · [[drm框架移植]] · [[cam框架移植]] · [[OOPS和PANIC排查]] · [[外挂移植和oops]] · [[移植与写驱动]]
+
 > 目标：在**不能刷验签 Kernel/U-Boot** 的 RK3562 多核板（SMIOS）上，用可换 DTB + OOT `.ko` 打通 RK809 喇叭，并跑通 WAV/MP3 播放。  
 > 板上内核：`5.10.198 #236`，`# CONFIG_SOUND is not set`。  
-> SDK 驱动源码树：`kernel-5.10`（Rockchip **5.10.226** 音频）+ 198 ABI 对齐（复用 DRM 的 `switch-kernel-abi.sh`）。  
+> 驱动源码基线：`kernel-5.10`（SDK Rockchip **5.10.226** 音频树副本，仅代码来源备注）+ 按现网 **`5.10.198 #236`** ABI 基准对齐（复用 DRM 的 `switch-kernel-abi.sh`）。  
 > 板型：Rockchip RK3562J CORE DDR4 V10（KX；外置功放 HPL/HPR + `GPIO3_C6` PA_CTL）。
 ### 双链路切换（226 SDK 整编 ↔ 198 OOT）
 

@@ -1,5 +1,7 @@
 # ALSA / ASoC 框架通关指南（通用核心 + Rockchip 三层源码）
 
+> 相关：[[ALSA框架移植]] · [[移植多媒体总览]] · [[drm框架详解]] · [[cam框架详解]] · [[OOPS和PANIC排查]] · [[SMIOS-RK3562J]]
+
 > 目标：先建立 **Linux ALSA / ASoC 通用模型**，再对照本仓库 **Rockchip OOT 音频源码** 吃透 SAI + RK809 + multicodecs 挂载与出声。  
 > 代码根：`kernel-5.10/sound/`，板级 DT：`kx/rockchip/`。
 

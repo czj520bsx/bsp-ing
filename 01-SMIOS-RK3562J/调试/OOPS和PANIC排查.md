@@ -1,6 +1,15 @@
+---
+aliases:
+  - OOT-KO-OOPS-CASES
+  - OOT-KO-OOPS-CASES.md
+  - Oops案例集
+---
+
+> 相关：[[外挂移植和oops]] · [[移植多媒体总览]] · [[drm框架移植]] · [[ALSA框架移植]] · [[cam框架移植]] · [[移植与写驱动]] · [[SMIOS-RK3562J]]
+
 # OOT 挂 ko 故障案例集（真实串口日志）
 
-来源：RK3562 多核板 **DRM / ALSA / 摄像头(GC05A2+rkaiq)** 外挂移植（现网 `5.10.198 #236`：`# CONFIG_DRM` / `SOUND` / `MEDIA_SUPPORT` is not set；SDK 驱动源码偏 5.10.226）。  
+来源：RK3562 多核板 **DRM / ALSA / 摄像头(GC05A2+rkaiq)** 外挂移植（现网运行内核：`uname -r` = `5.10.198`，`uname -v` = `#236 SMP PREEMPT Mon Jul 27 16:58:18 CST 2026`；`#236` 为构建号 / ABI 基准；`# CONFIG_DRM` / `SOUND` / `MEDIA_SUPPORT` is not set；驱动基于 SDK Rockchip 源码、按现网 `5.10.198 #236` 的 ABI 对齐）。  
 日志均为当时板上原样或与当时一致的关键打印。摄像头案例如无完整 Oops 栈，亦保留 **dmesg/工具输出中的关键行**。
 
 **读日志口诀**：日志几乎从不写 `ABI mismatch`；它只告诉你 **缺符号 / 在哪崩 / 谁在加载**。ABI 是事后根据栈与编译环境推出来的。
@@ -679,4 +688,4 @@ Failed to open /dev/video1
 
 音频侧补充：很多「没声」**不是 Oops**（案例 8/9/12/13）；先确认有没有 card、有没有 bridge、Path 对不对，再和 `put_pid` 类崩溃分开处理。
 
-摄像头侧补充：很多「第二次没图」先是 **CMA/`REQBUFS`**（案例 17），不一定是 Oops；二次才崩再按案例 18 查 3A/STREAMOFF。完整流程见 [`cam/README.md`](./cam/README.md)、[`OOT-PORTING-GUIDE.md`](./OOT-PORTING-GUIDE.md)。
+摄像头侧补充：很多「第二次没图」先是 **CMA/`REQBUFS`**（案例 17），不一定是 Oops；二次才崩再按案例 18 查 3A/STREAMOFF。完整流程见 `kx/移植/cam/README.md`、[[移植多媒体总览|OOT-PORTING-GUIDE]]。

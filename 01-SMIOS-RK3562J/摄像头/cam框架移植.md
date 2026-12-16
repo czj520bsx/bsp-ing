@@ -1,5 +1,7 @@
 # 一、背景情况
 
+> 相关：[[cam框架详解]] · [[移植多媒体总览]] · [[drm框架移植]] · [[ALSA框架移植]] · [[OOPS和PANIC排查]] · [[外挂移植和oops]] · [[移植与写驱动]]
+
 ## 约束：多芯系统因验签文件，不能改内核
 
 多核（SMIOS）板上跑的是已验签内核：
@@ -33,7 +35,7 @@ SDK Buildroot 开发板常见是：
 ## 方案演进（认识过程）
 
 1. 现核无 MEDIA → 必须整栈 OOT（mc/videodev/vb2/phy/cif/isp/sensor）。
-2. 驱动源码用 **SDK 226 系 Rockchip 树副本**，用 **198 ABI 头 + canary 1192** 编出 vermagic=`5.10.198`。
+2. 驱动源码用 **SDK 226 系 Rockchip 树副本**（代码来源），按 **现网 5.10.198 #236 ABI 基准（头文件布局 + canary 1192）** 编出 vermagic=`5.10.198`。
 3. 无可用 IOMMU domain：关 IQ DDR 模块，走寄存器 3A + 真 DMA-CMA。
 4. 与 rkaiq 握手对齐 STREAM_START/STOP；二次抓拍靠真 CMA + keep IQ，不用「永远不 free」堵 UAF。
 
@@ -103,7 +105,7 @@ GC05A2 (MIPI CSI-2)
 | CIF `/dev/video1` open fail | 非主路径 | **可忽略** |
 | `cam_mclk` 与 sensor 自管电 | 时钟/复位冲突 | sensor 自管 xvclk；insmod 卸 `cam_mclk` |
 
-细节案例见 [`OOT-KO-OOPS-CASES.md`](./OOT-KO-OOPS-CASES.md) 案例 15–20。
+细节案例见 [[OOPS和PANIC排查|OOT-KO-OOPS-CASES]] 案例 15–20。
 
 ---
 
@@ -254,6 +256,6 @@ keep IQ/3DNR/stats CMA (params still open)
 | 移植副本 | `kx/移植/cam/` |
 | 上板包 | `kx/移植/cam/cam-kos-198/` |
 | 操作 README | `kx/移植/cam/README.md` |
-| 框架详解 | `kx/移植/cam框架详解.md` |
-| Oops 案例 | `kx/移植/OOT-KO-OOPS-CASES.md`（15–20） |
+| 框架详解 | [[cam框架详解]] |
+| Oops 案例 | [[OOPS和PANIC排查]]（15–20） |
 | 相机 DT | `kx/移植/rockchip/kx_rk3562-camera.dtsi` + 板级 dts |
